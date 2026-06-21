@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slice & Smile - Crafted Pizza</title>
+
+    <link class="icon" type="image/png" href="images/logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Homenaje&family=Hurricane&family=Mansalva&family=Mogra&family=Neucha&family=Odibee+Sans&family=Oswald:wght@400;700&family=Patua+One&display=swap" rel="stylesheet">    
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <h1 class="logo">Slice & Smile</h1>
+            <div class="cart-button">
+                <img src="images/cart.png" class="cart-icon" alt="Cart">
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-banner">
+        <img src="images/mascot.png" class="mascot-logo" alt="Mascot">
+    </section>
+
+    <section class="slogan-bar">
+        <p class="slogan-text">Build your perfect pizza or choose from the ready-made ones!</p>
+    </section>
+
+    <div class="catalog-section">
+
+        <section class="catalog">
+        
+            <div class="pizza-card">
+                <img src="images/pizza-cheese.webp" class="pizza-image" alt="Four Cheese">
+                <h3 class="pizza-title">Four Cheese</h3>
+                <p class="pizza-ingredients">Mozzarella, parmesan, cheddar, blue cheese, creamy sauce.</p>
+                <div class="pizza-footer">
+                    <div class="price-badge">$12.99</div>
+                    <button class="add-button">ADD</button>
+                </div>
+            </div>
+
+            <div class="pizza-card">
+                <img src="images/pizza-pepperoni.jfif" class="pizza-image" alt="Pepperoni Classico">
+                <h3 class="pizza-title">Pepperoni Classico</h3>
+                <p class="pizza-ingredients">Spicy pepperoni, mozzarella cheese, signature tomato sauce.</p>
+                <div class="pizza-footer">
+                    <div class="price-badge">$11.99</div>
+                    <button class="add-button">ADD</button>
+                </div>
+            </div>
+
+            <div class="pizza-card">
+                <img src="images/pizza-chicken.jpg" class="pizza-image" alt="BBQ Chicken & Mushroom">
+                <h3 class="pizza-title">BBQ Chicken & Mushroom</h3>
+                <p class="pizza-ingredients">Grilled chicken, fresh mushrooms, BBQ sauce, red onion, mozzarella.</p>
+                <div class="pizza-footer">
+                    <div class="price-badge">$13.49</div>
+                    <button class="add-button">ADD</button>
+                </div>
+            </div>
+
+            <div class="pizza-card">
+                <img src="images/pizza-hawaiian.jpg" class="pizza-image" alt="Hawaiian Classic">
+                <h3 class="pizza-title">Hawaiian Classic</h3>
+                <p class="pizza-ingredients">Juicy pineapple chunks, sliced ham, mozzarella cheese, tomato sauce.</p>
+                <div class="pizza-footer">
+                    <div class="price-badge">$12.49</div>
+                    <button class="add-button">ADD</button>
+                </div>
+            </div>
+
+            <div class="pizza-card">
+                <img src="images/pizza-veggie.jpg" class="pizza-image" alt="Veggie Delight">
+                <h3 class="pizza-title">Veggie Delight</h3>
+                <p class="pizza-ingredients">Fresh bell peppers, sweet corn, mushrooms, olives, tomatoes, mozzarella.</p>
+                <div class="pizza-footer">
+                    <div class="price-badge">$10.99</div>
+                    <button class="add-button">ADD</button>
+                </div>
+            </div>
+
+        </section>
+
+    </div>
+
+    <section class="constructor-section">
+        <div class="constructor-container">
+            
+            <div class="constructor-left">
+                <img src="images/pizza-box.png" class="pizza-box" alt="Pizza Box">
+                <div class="pizza-dough" id="pizza-dough"></div>
+            </div>
+
+            <div class="constructor-right">
+                <h2 class="constructor-title">CREATE YOUR PIZZA</h2>
+                
+                <div class="control-panel">
+                    
+                    <div class="panel-card size-card">
+                        <h4 class="card-subtitle">Size</h4>
+                        <div class="size-options">
+                            <div class="option-row">
+                                <button class="size-btn small active">Small</button>
+                                <span class="option-price">$8.99</span>
+                            </div>
+                            <div class="option-row">
+                                <button class="size-btn medium">Medium</button>
+                                <span class="option-price">+$2.00</span>
+                            </div>
+                            <div class="option-row">
+                                <button class="size-btn large">Large</button>
+                                <span class="option-price">+$4.00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="panel-card toppings-card">
+                        <h4 class="card-subtitle">Toppings</h4>
+                        <div class="toppings-options">
+                            <label class="topping-row">
+                                <span class="checkbox-container">
+                                    <input type="checkbox" id="topping-pepperoni" value="1.50">
+                                    <span class="custom-checkbox"></span>
+                                    Pepperoni
+                                </span>
+                                <span class="topping-price">+$1.50</span>
+                            </label>
+                            <label class="topping-row">
+                                <span class="checkbox-container">
+                                    <input type="checkbox" id="topping-mushrooms" value="1.00">
+                                    <span class="custom-checkbox"></span>
+                                    Mushrooms
+                                </span>
+                                <span class="topping-price">+$1.00</span>
+                            </label>
+                            <label class="topping-row">
+                                <span class="checkbox-container">
+                                    <input type="checkbox" id="topping-olives" value="0.75">
+                                    <span class="custom-checkbox"></span>
+                                    Olives
+                                </span>
+                                <span class="topping-price">+$0.75</span>
+                            </label>
+                            <label class="topping-row">
+                                <span class="checkbox-container">
+                                    <input type="checkbox" id="topping-cheese" value="1.25">
+                                    <span class="custom-checkbox"></span>
+                                    Extra Cheese
+                                </span>
+                                <span class="topping-price">+$1.25</span>
+                            </label>
+                            <label class="topping-row">
+                                <span class="checkbox-container">
+                                    <input type="checkbox" id="topping-tomato" value="1.10">
+                                    <span class="custom-checkbox"></span>
+                                    Tomatoes
+                                </span>
+                                <span class="topping-price">+$1.10</span>
+                            </label>
+                            <label class="topping-row">
+                                <span class="checkbox-container">
+                                    <input type="checkbox" id="topping-bacon" value="1.75">
+                                    <span class="custom-checkbox"></span>
+                                    Crispy Bacon
+                                </span>
+                                <span class="topping-price">+$1.75</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="panel-card total-card">
+                        <span class="total-label">TOTAL:</span>
+                        <span class="total-price" id="total-price">$8.99</span>
+                    </div>
+
+                    <button class="add-to-cart-btn">ADD TO CART</button>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            
+            <div class="footer-center">
+                <h3 class="footer-logo">Slice & Smile</h3>
+                <p class="footer-text">Open daily: 10:00 AM - 11:00 PM</p>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-text">+1(555) 123-4567</p>
+                <p class="footer-text">© 2026 Slice & Smile. All rights reserved</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3 class="cart-drawer-title">Your Order</h3>
+            <button class="cart-drawer-close" id="cart-close-btn">&times;</button>
+        </div>
+        
+        <div class="cart-drawer-items" id="cart-items-container">
+            <p class="empty-cart-msg">Your cart is empty. Add some pizza!</p>
+        </div>
+        
+        <div class="cart-drawer-footer">
+            <div class="cart-drawer-total">
+                <span>Total:</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button class="cart-checkout-btn">CHECKOUT</button>
+        </div>
+    </div>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
